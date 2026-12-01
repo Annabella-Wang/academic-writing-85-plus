@@ -1,0 +1,4 @@
+interface:
+  display_name: "85+学术写作"
+  short_description: "面向英方课程的学术写作，强化批判论证、证据边界与哈佛引用核查"
+  default_prompt: "用 $academic-writing-85-plus 根据这次评分标准审阅我的学术草稿。"

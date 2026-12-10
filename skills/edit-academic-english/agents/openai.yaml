@@ -1,0 +1,4 @@
+interface:
+  display_name: "按我的偏好定稿英文"
+  short_description: "按个人偏好用英式英语润色整篇学术稿件或指定段落，保留作者声音与证据强度，统一全文措辞、标点和引用。"
+  default_prompt: "用 $edit-academic-english 按我的偏好润色整篇英文稿，核对各章节的术语、数据和结论，交付完整修订稿。"
